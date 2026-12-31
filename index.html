@@ -530,5 +530,16 @@
       showScreen("screen-start");
     });
   </script>
+<audio id="bgMusic" src="./Frozy_-_Parano__Lyrics__ft._DDB(128k).m4a" loop preload="auto"></audio>
+<script>
+  (() => {
+    const bgMusic = document.getElementById("bgMusic");
+    if (!bgMusic) return;
+    bgMusic.volume = 0.4;
+    document.addEventListener("click", () => {
+      bgMusic.play().catch(() => {});
+    }, { once: true });
+  })();
+</script>
 </body>
 </html>
